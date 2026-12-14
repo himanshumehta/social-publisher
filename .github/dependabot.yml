@@ -1,17 +1,40 @@
 version: 2
+# One grouped PR per ecosystem per month, with semver-major bumps split into
+# their own group so a breaking upgrade never blocks the routine ones.
 updates:
   - package-ecosystem: gomod
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    open-pull-requests-limit: 5
     groups:
+      go-major:
+        patterns: ["*"]
+        update-types: [major]
       go-dependencies:
         patterns: ["*"]
+        update-types: [minor, patch]
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    open-pull-requests-limit: 5
+    groups:
+      actions-major:
+        patterns: ["*"]
+        update-types: [major]
+      actions:
+        patterns: ["*"]
+        update-types: [minor, patch]
   - package-ecosystem: docker
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    open-pull-requests-limit: 5
+    groups:
+      docker-major:
+        patterns: ["*"]
+        update-types: [major]
+      docker-images:
+        patterns: ["*"]
+        update-types: [minor, patch]
