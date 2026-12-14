@@ -225,7 +225,7 @@ The bucket held one `video.mp4` (6.7 MiB) and one `thumbnail.jpg` after both sen
 
 ## Quickstart
 
-Requirements: Go 1.26+ (the `toolchain go1.27.4` line in `go.mod` downloads the exact toolchain), PostgreSQL (CI runs 16; this quickstart was verified against 18), Redis (checked with 7.2), `curl` and `jq`. No accounts or API keys.
+Requirements: Go 1.26+ (the `toolchain go1.27.5` line in `go.mod` downloads the exact toolchain), PostgreSQL (CI runs 16; this quickstart was verified against 18), Redis (checked with 7.2), `curl` and `jq`. No accounts or API keys.
 
 ```bash
 git clone https://github.com/himanshumehta/social-publisher && cd social-publisher
